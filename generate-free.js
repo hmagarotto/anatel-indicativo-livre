@@ -1,6 +1,6 @@
-import states_ab2 from './classe-ab2.json' assert { type: 'json' };
-import states_ab3 from './classe-ab3.json' assert { type: 'json' };
-import states_c from './classe-c.json' assert { type: 'json' };
+import states_ab2 from './classe-ab2.json' with { type: 'json' };
+import states_ab3 from './classe-ab3.json' with { type: 'json' };
+import states_c   from './classe-c.json'   with { type: 'json' };
 import { readFileSync, writeFileSync } from 'fs';
 
 const file_preamble = `Gerado por Henrique PU2WHM em ${(new Date()).toLocaleDateString()}\nsite: www.pu2whm.com\n`;
